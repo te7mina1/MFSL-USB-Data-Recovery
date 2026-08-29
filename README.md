@@ -10,16 +10,17 @@ The project was designed as a small real-world organizational case study in whic
 
 ## Case Overview
 
-**Case ID:** `MFSL-DFIR-2026-001`  
-**Evidence ID:** `MFSL-E-001`  
-**Evidence:** 8 GB USB Flash Drive  
-**Device:** VendorCo ProductCode  
-**Linux Device:** `/dev/sdb`  
-**Reported Size:** 8,053,063,680 bytes (7.50 GiB / 8.05 GB)  
-**Sector Size:** 512 bytes  
-**Image Format:** Expert Witness Format (E01)  
-**Acquisition Tool:** Guymager 0.8.13  
-**Examination Tool:** Autopsy 4.23.1  
+| **Case ID:** | `MFSL-DFIR-2026-001` |
+| ------------ | -------------------- |
+| **Evidence ID:** | `MFSL-E-001` |
+| **Evidence:** | 8 GB USB Flash Drive |
+| **Device:** | VendorCo ProductCode |
+| **Linux Device:** | `/dev/sdb` |
+| **Reported Size:** | 8,053,063,680 bytes (7.50 GiB / 8.05 GB) |
+| **Sector Size:** | 512 bytes |
+| **Image Format:** | Expert Witness Format (E01) |
+| **Acquisition Tool:** | Guymager 0.8.13 |
+| **Examination Tool:** | Autopsy 4.23.1 | 
 
 The USB was prepared as a controlled home-lab evidence source containing a mixture of ordinary organizational material and potentially relevant artifacts such as business documents, spreadsheets, images, credential-related text, scripts, archives, and deleted files.
 
