@@ -115,6 +115,13 @@ and to perform **image verification after acquisition**.
 
 ---
 
+<img width="977" height="633" alt="1-formattedDisk" src="https://github.com/user-attachments/assets/1be8ffe6-77ae-45a7-bcfc-60afb5f8415a" />
+<img width="1282" height="653" alt="3-fileFormat" src="https://github.com/user-attachments/assets/5b89bed1-c76b-4172-b801-584aaee5c457" />
+<img width="1253" height="610" alt="4-imagingDisk" src="https://github.com/user-attachments/assets/92adf0e0-b93d-426e-a6bd-84e5d9b79dcf" />
+<img width="1001" height="635" alt="5-images" src="https://github.com/user-attachments/assets/40ae0680-61a1-4110-bfa2-cb670ee89e8f" />
+
+---
+
 ## Artifacts Recovered / Identified
 
 Autopsy identified a broad range of artifacts from the image.
@@ -132,6 +139,13 @@ Autopsy identified a broad range of artifacts from the image.
 | Encryption Suspected | **1** | Artifact requiring further examination |
 
 The counts above are based on the Autopsy examination view captured during the project and represent the state of the case at the time of analysis.
+
+---
+
+<img width="1338" height="766" alt="7-autopsyImage" src="https://github.com/user-attachments/assets/e3d1545f-29c9-41e3-bb3d-1f116c7fc5dc" />
+<img width="1325" height="778" alt="8-autopsyDatasource" src="https://github.com/user-attachments/assets/421d1d2e-0ec1-43ac-af68-bf13e7590a37" />
+<img width="1918" height="968" alt="10-autopsyRecovery1" src="https://github.com/user-attachments/assets/1c7d73d0-bd5a-404f-b2e7-8d393306a646" />
+<img width="1919" height="925" alt="11-autopsyRecovery2" src="https://github.com/user-attachments/assets/1420fced-bd3f-4c18-ac85-36ada4478438" />
 
 ---
 
