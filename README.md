@@ -269,5 +269,3 @@ This project demonstrates practical experience with a complete removable-media f
 
 The goal was not simply to locate files, but to demonstrate how a forensic examiner can **acquire, preserve, examine, interpret, and document digital evidence in a controlled investigation**.
 
-
-> **Do not upload the raw E01 forensic image or any sensitive-looking evidence files directly to a public GitHub repository.** Keep the forensic image locally/private and publish only the report, selected screenshots, sanitized notes, hashes where appropriate, and synthetic/non-sensitive sample artifacts.
